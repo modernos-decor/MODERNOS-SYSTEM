@@ -1,0 +1,28 @@
+{
+  "version": "1.15.0",
+  "published_at": "2026-12-02T17:18:50.602Z",
+  "notes": "• Tecido no pedido: no item do pedido, botão \"Corte do tecido\". O plano abre com o modelo, o tamanho, o tecido e a cor do item; \"Usar no custo\" lança no custo do pedido a metragem a comprar × o preço do metro do tecido (ex.: Linho Saturno R$ 15,00/m).\n• Baixa no estoque: \"Comprei e cortei\" registra a entrada da metragem comprada e a saída do que foi cortado (a reserva fica no estoque); \"Só baixar\" para tecido que já estava no estoque; \"Estornar\" devolve.\n• O programa aprende: histórico de consumo de tecido por pedido e por modelo (metros de tecido por metro de sofá) e sugestão de metragem pela experiência nos próximos pedidos do mesmo modelo.\n• Todas as peças no MESMO SENTIDO do tecido (padrão): nenhuma peça é girada — evita o efeito furta-cor no veludo e em tramas grandes. Seta vermelha ↑ marca o topo de cada peça. Girar só se permitido (tecido liso: forro, TNT).\n• Molas ensacadas: 1 painel de 1,00 × 1,00 m por assento (o painel encolhe/estica para o assento).\n• Ficha de cotação de loja em loja: folha deitada com 3 lojas (nome, contato, frete, prazo) e o preço de cada uma, com TODOS os itens (tecidos, espumas, insumos, ferragens, mecanismos, embalagens, adicionais), espumas D28/D33 de 1 a 10 cm e itens comuns ainda não cadastrados.\n• Atualizações: canal oficial no GitHub modernos-decor/MODERNOS-SYSTEM (o endereço antigo é trocado sozinho).",
+  "installer": {
+    "name": "ModernosSofaERP-Setup-1.15.0.exe",
+    "url": "ModernosSofaERP-Setup-1.15.0.exe",
+    "size": 113394487,
+    "sha256": "da49bb9cd8209b856070edbcc128d691925fa522cdec2309e521ecd582d1cd66"
+  },
+  "parts": [
+    {
+      "name": "ModernosSofaERP-Setup-1.15.0.parte0.bin",
+      "size": 39845888,
+      "sha256": "4a97e7bdc0dc8d6e7bb3f8c09d3316d0c90df1fa1229e085da0eb66a9f768d01"
+    },
+    {
+      "name": "ModernosSofaERP-Setup-1.15.0.parte1.bin",
+      "size": 39845888,
+      "sha256": "2b537340e6490754f5bcf302354a941278cb1787d8ab7b6dea5c2e851b508277"
+    },
+    {
+      "name": "ModernosSofaERP-Setup-1.15.0.parte2.bin",
+      "size": 33702711,
+      "sha256": "a33b5ca6172d92f35619437320ac082ed783b3a45e01e3802ecba7b2160732e6"
+    }
+  ]
+}
