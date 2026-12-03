@@ -1,28 +1,28 @@
 {
-  "version": "1.15.0",
-  "published_at": "2026-12-02T17:18:50.602Z",
-  "notes": "• Tecido no pedido: no item do pedido, botão \"Corte do tecido\". O plano abre com o modelo, o tamanho, o tecido e a cor do item; \"Usar no custo\" lança no custo do pedido a metragem a comprar × o preço do metro do tecido (ex.: Linho Saturno R$ 15,00/m).\n• Baixa no estoque: \"Comprei e cortei\" registra a entrada da metragem comprada e a saída do que foi cortado (a reserva fica no estoque); \"Só baixar\" para tecido que já estava no estoque; \"Estornar\" devolve.\n• O programa aprende: histórico de consumo de tecido por pedido e por modelo (metros de tecido por metro de sofá) e sugestão de metragem pela experiência nos próximos pedidos do mesmo modelo.\n• Todas as peças no MESMO SENTIDO do tecido (padrão): nenhuma peça é girada — evita o efeito furta-cor no veludo e em tramas grandes. Seta vermelha ↑ marca o topo de cada peça. Girar só se permitido (tecido liso: forro, TNT).\n• Molas ensacadas: 1 painel de 1,00 × 1,00 m por assento (o painel encolhe/estica para o assento).\n• Ficha de cotação de loja em loja: folha deitada com 3 lojas (nome, contato, frete, prazo) e o preço de cada uma, com TODOS os itens (tecidos, espumas, insumos, ferragens, mecanismos, embalagens, adicionais), espumas D28/D33 de 1 a 10 cm e itens comuns ainda não cadastrados.\n• Atualizações: canal oficial no GitHub modernos-decor/MODERNOS-SYSTEM (o endereço antigo é trocado sozinho).",
+  "version": "1.15.1",
+  "published_at": "2026-12-03T01:07:27.472Z",
+  "notes": "• Mapa do corte do tecido em 1 folha A4 deitada (botão \"Mapa em 1 folha A4\"): o rolo inteiro desenhado de uma vez, em faixas, com régua em metros, cada tipo de peça numa cor, trechos T1, T2…, sobras hachuradas, quadro de informações (aproveitamento, gasto, reserva, quanto comprar, custo) e lista de peças com caixinhas. O mapa também é a 1ª página do plano completo.\n• Correção: documentos de 1 página (recibo, comprovante, mapa) não saem mais com uma folha em branco a mais; o rodapé fica dentro da margem de cada página.",
   "installer": {
-    "name": "ModernosSofaERP-Setup-1.15.0.exe",
-    "url": "ModernosSofaERP-Setup-1.15.0.exe",
-    "size": 113394487,
-    "sha256": "da49bb9cd8209b856070edbcc128d691925fa522cdec2309e521ecd582d1cd66"
+    "name": "ModernosSofaERP-Setup-1.15.1.exe",
+    "url": "ModernosSofaERP-Setup-1.15.1.exe",
+    "size": 113402510,
+    "sha256": "0e101b7af0921a73913a75c1a26145c21505a3e7e077b1fc5b7c3a86793fe860"
   },
   "parts": [
     {
-      "name": "ModernosSofaERP-Setup-1.15.0.parte0.bin",
+      "name": "ModernosSofaERP-Setup-1.15.1.parte0.bin",
       "size": 39845888,
-      "sha256": "4a97e7bdc0dc8d6e7bb3f8c09d3316d0c90df1fa1229e085da0eb66a9f768d01"
+      "sha256": "8ad2c09148a7fba8c749c6603399076e0adedba13fa504f6140461d0a7ff66ae"
     },
     {
-      "name": "ModernosSofaERP-Setup-1.15.0.parte1.bin",
+      "name": "ModernosSofaERP-Setup-1.15.1.parte1.bin",
       "size": 39845888,
-      "sha256": "2b537340e6490754f5bcf302354a941278cb1787d8ab7b6dea5c2e851b508277"
+      "sha256": "0cc23d6200a1232cf10bb33f94c612df780063e8143d0651448d27d86a85ef51"
     },
     {
-      "name": "ModernosSofaERP-Setup-1.15.0.parte2.bin",
-      "size": 33702711,
-      "sha256": "a33b5ca6172d92f35619437320ac082ed783b3a45e01e3802ecba7b2160732e6"
+      "name": "ModernosSofaERP-Setup-1.15.1.parte2.bin",
+      "size": 33710734,
+      "sha256": "ee98daf497f87471fe9d8b3a03531c53ff8f8d55a813b79377cb604b2a9b75fd"
     }
   ]
 }
