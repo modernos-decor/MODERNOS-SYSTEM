@@ -1,28 +1,28 @@
 {
-  "version": "1.16.1",
-  "published_at": "2026-12-03T04:56:38.097Z",
-  "notes": "• Leitor de fichas em texto mais esperto: entende \"À vista R$ X ou no cartão R$ Y\" (com a forma antes do valor), respeita \"escolhido: cartão\", guarda o adicional com o preço (ex.: \"Estrutura SOFT + Molas (R$ 400)\") e os detalhes escritos depois do tamanho (ex.: \"braços de 15 cm com costura frisada\").",
+  "version": "1.17.0",
+  "published_at": "2026-12-03T05:33:46.663Z",
+  "notes": "• PAINEL DE COMANDO no Dashboard (abre em \"Tudo\" — desde o início):\n  – Faturamento vendido (produtos + frete), Lucro estimado (custo real quando lançado; senão a margem simulada de 30%, que você muda clicando no número), Ticket médio e Prazo médio de entrega em dias corridos (do pedido à entrega, com % no prazo).\n  – \"Se todos fossem à vista × no cartão\": soma dos preços à vista e no cartão de cada pedido e a diferença.\n  – Caminho dos pedidos: vendidos → na fila/produção → entregues → a receber, com quantidade e valor; recebido no período.\n  – Fretes: cobrado dos clientes, entregas feitas, pago aos motoristas e saldo do frete (avisa se o frete dá prejuízo).\n• Pedido: campos \"Preço à vista\", \"Preço no cartão\" e \"Frete pago ao motorista\" (salvam sozinhos, até em pedido entregue). A ficha colada já preenche à vista e cartão.\n• Janela Entregar: campo \"Frete pago ao motorista\".\n• Dashboard mais limpo: os cartões antigos repetidos saíram; \"Mais indicadores\" fica recolhido.",
   "installer": {
-    "name": "ModernosSofaERP-Setup-1.16.1.exe",
-    "url": "ModernosSofaERP-Setup-1.16.1.exe",
-    "size": 113484965,
-    "sha256": "a1897ccfdc9788290f46e62a3d82bcbc3f6aedc48deef4f620e22a860006d8a2"
+    "name": "ModernosSofaERP-Setup-1.17.0.exe",
+    "url": "ModernosSofaERP-Setup-1.17.0.exe",
+    "size": 113481135,
+    "sha256": "a02d5ce24507f4f441180617ee2df3edc3f7351b788d10d3d70380092026c7a7"
   },
   "parts": [
     {
-      "name": "ModernosSofaERP-Setup-1.16.1.parte0.bin",
+      "name": "ModernosSofaERP-Setup-1.17.0.parte0.bin",
       "size": 39845888,
-      "sha256": "e964e636513ae3df724f2d11e2405404c84aa96f7b9b5d4e151e1e7bb992b47c"
+      "sha256": "7d589a2b8f31c05006444dc54295f1a982c8d5338622d416fafbec237f3709b5"
     },
     {
-      "name": "ModernosSofaERP-Setup-1.16.1.parte1.bin",
+      "name": "ModernosSofaERP-Setup-1.17.0.parte1.bin",
       "size": 39845888,
-      "sha256": "50807ca9c77141eb9f6e5ae41818f159297caa9632bfe868dec5005bd9af5a67"
+      "sha256": "f58aaa63d8b1d4fc1826c523ef680d1d89ab3c02ad67c4a852625531e380c02c"
     },
     {
-      "name": "ModernosSofaERP-Setup-1.16.1.parte2.bin",
-      "size": 33793189,
-      "sha256": "e6ab5eac78e303b9541d3c7d1c694e70acc254591efc66e4eb4d2b81f03a04d8"
+      "name": "ModernosSofaERP-Setup-1.17.0.parte2.bin",
+      "size": 33789359,
+      "sha256": "7266080f4e8db4c7356add40934475d2205228838e66917f5067af6b974f5c59"
     }
   ]
 }
