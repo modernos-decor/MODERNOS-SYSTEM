@@ -1,28 +1,28 @@
 {
-  "version": "1.15.7",
-  "published_at": "2026-12-03T03:07:11.747Z",
-  "notes": "• Novas fotos da marca no programa: tela de entrada, faixa do Dashboard, faixa do Resumo do dia e cartão do menu lateral (alterna entre duas fotos a cada vez que o programa abre).\n• As fotos podem ser trocadas a qualquer momento em Configurações → Identidade visual.",
+  "version": "1.15.8",
+  "published_at": "2026-12-03T03:17:27.521Z",
+  "notes": "• Visual harmonizado: cada tela com uma imagem que faz sentido — entrada com a foto da marca; Dashboard, Resumo do dia e menu com o sofá no ambiente de tom quente (mesma família de cores).\n• Novos espaços para fotos com o mesmo tratamento: faixa da Produção (foto da fábrica) e faixa dos planos de corte (foto de projeto/corte). As fotos podem ser colocadas em Configurações → Identidade visual.",
   "installer": {
-    "name": "ModernosSofaERP-Setup-1.15.7.exe",
-    "url": "ModernosSofaERP-Setup-1.15.7.exe",
-    "size": 113619109,
-    "sha256": "ba950eb21ec2838d71b47574e4975e667a1b71ac4a5f6ecf6dfb0e320d54a05f"
+    "name": "ModernosSofaERP-Setup-1.15.8.exe",
+    "url": "ModernosSofaERP-Setup-1.15.8.exe",
+    "size": 113450329,
+    "sha256": "d8dde2feb202e374898f305e1bd32df77240dae844bc0ab0adf422caf02650aa"
   },
   "parts": [
     {
-      "name": "ModernosSofaERP-Setup-1.15.7.parte0.bin",
+      "name": "ModernosSofaERP-Setup-1.15.8.parte0.bin",
       "size": 39845888,
-      "sha256": "094f951f5bd27fa8ba6536420476d783fa25ee7983c018403a3c4264f87c8155"
+      "sha256": "fd66fb21dbff59e795c0d89abfa22be89176c7593f0bea15297f2de982ea120c"
     },
     {
-      "name": "ModernosSofaERP-Setup-1.15.7.parte1.bin",
+      "name": "ModernosSofaERP-Setup-1.15.8.parte1.bin",
       "size": 39845888,
-      "sha256": "a00d525c45e3137c4b4075490a733808b608f926cddcdf0358eb63018f7eea96"
+      "sha256": "f706fe853ade0c3d3fbd3e571adc63d28568f620edfc3ef66db9b6447ffdf727"
     },
     {
-      "name": "ModernosSofaERP-Setup-1.15.7.parte2.bin",
-      "size": 33927333,
-      "sha256": "6fa97f25c041389535361885bc730e10a127933db74276a54b9e537d218c4b32"
+      "name": "ModernosSofaERP-Setup-1.15.8.parte2.bin",
+      "size": 33758553,
+      "sha256": "18057817bb67f7d42c249e25339ec5d14953cddcdc7cdf59fafe13a171cb04d4"
     }
   ]
 }
