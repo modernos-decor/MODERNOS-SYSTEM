@@ -1,28 +1,28 @@
 {
-  "version": "1.15.3",
-  "published_at": "2026-12-03T01:38:54.250Z",
-  "notes": "• Mapa e plano de corte do tecido mais fáceis de ler na impressão: dentro de cada peça aparecem a letra (A1, B2…), o NOME da peça e as MEDIDAS logo abaixo, em preto e negrito, o maior possível. Nas peças estreitas o texto fica em pé.\n• Régua em metros e números dos trechos maiores e mais escuros; legenda sem cortar na lateral.",
+  "version": "1.15.4",
+  "published_at": "2026-12-03T01:49:03.781Z",
+  "notes": "• Ordem do corte do tecido: 1º as peças inteiras de 1,40 m; 2º os trechos com peças encaixadas SEM sobra; 3º, no fim do rolo, os trechos COM sobra, lado a lado — a sobra fica numa tira contínua, sem ser picada.\n• Textos dentro das peças em preto e negrito, com letra, nome e medidas (da 1.15.3).",
   "installer": {
-    "name": "ModernosSofaERP-Setup-1.15.3.exe",
-    "url": "ModernosSofaERP-Setup-1.15.3.exe",
-    "size": 113489907,
-    "sha256": "340b9b33df80c32bb012a0e73f18cab4052849156fd3f46c7bfbf65dd3443f17"
+    "name": "ModernosSofaERP-Setup-1.15.4.exe",
+    "url": "ModernosSofaERP-Setup-1.15.4.exe",
+    "size": 113456852,
+    "sha256": "1b065dd2b3b5223e77f738997b85ffbc5ec5ae3c9009e8772c56bb8de8d4de08"
   },
   "parts": [
     {
-      "name": "ModernosSofaERP-Setup-1.15.3.parte0.bin",
+      "name": "ModernosSofaERP-Setup-1.15.4.parte0.bin",
       "size": 39845888,
-      "sha256": "119073fcdd9088497a1ebd56e60f14b57d246bcf649eec4fcd9ad1074c4ee01f"
+      "sha256": "63571c543074f3a28bc6bf7f28ef090e45c21eaf41ad8f5ac6f2eb8636920014"
     },
     {
-      "name": "ModernosSofaERP-Setup-1.15.3.parte1.bin",
+      "name": "ModernosSofaERP-Setup-1.15.4.parte1.bin",
       "size": 39845888,
-      "sha256": "19c20e518f12052d37802b4816e228642173752824555168b32b6d2bb826e2e6"
+      "sha256": "cc008ff67b6b655af0fa6c0b9abdca4253243c5593f4ba5ec3804799015a9f17"
     },
     {
-      "name": "ModernosSofaERP-Setup-1.15.3.parte2.bin",
-      "size": 33798131,
-      "sha256": "294359d04703528c9653d8ef38ff650b714da5ed6ba89e0c9b3911d651f8fb96"
+      "name": "ModernosSofaERP-Setup-1.15.4.parte2.bin",
+      "size": 33765076,
+      "sha256": "e416ac54a6776c9a09d4a353524ce7cd528f8df8f0eb5f03349fe805e045f07e"
     }
   ]
 }
