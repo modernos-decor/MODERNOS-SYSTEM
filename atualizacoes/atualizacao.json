@@ -1,28 +1,28 @@
 {
-  "version": "1.15.1",
-  "published_at": "2026-12-03T01:07:27.472Z",
-  "notes": "• Mapa do corte do tecido em 1 folha A4 deitada (botão \"Mapa em 1 folha A4\"): o rolo inteiro desenhado de uma vez, em faixas, com régua em metros, cada tipo de peça numa cor, trechos T1, T2…, sobras hachuradas, quadro de informações (aproveitamento, gasto, reserva, quanto comprar, custo) e lista de peças com caixinhas. O mapa também é a 1ª página do plano completo.\n• Correção: documentos de 1 página (recibo, comprovante, mapa) não saem mais com uma folha em branco a mais; o rodapé fica dentro da margem de cada página.",
+  "version": "1.15.2",
+  "published_at": "2026-12-03T01:25:14.680Z",
+  "notes": "• Plano de tecido em ordem lógica: primeiro as peças inteiras de 1,40 m (sem sobra), em ordem de letra; depois as que deixam sobra.\n• Sentido que mais economiza (padrão): as peças com sobra e as menores (laterais, faixas) giram para aproveitar os espaços. Ex.: sofá 2,50 m volta a gastar 14,83 m (comprar 15,90 m) — 1,20 m a menos.\n• Peças da mesma altura ficam lado a lado num trecho só (ex.: os 2 assentos), com a sobra numa tira única embaixo: menos cortes e sobra maior para guardar. O sofá 2,50 m passou de 24 para 12 trechos.\n• Veludo / tecido com pelo ou estampa: marque \"todas as peças no mesmo sentido\" e nenhuma peça é girada.",
   "installer": {
-    "name": "ModernosSofaERP-Setup-1.15.1.exe",
-    "url": "ModernosSofaERP-Setup-1.15.1.exe",
-    "size": 113402510,
-    "sha256": "0e101b7af0921a73913a75c1a26145c21505a3e7e077b1fc5b7c3a86793fe860"
+    "name": "ModernosSofaERP-Setup-1.15.2.exe",
+    "url": "ModernosSofaERP-Setup-1.15.2.exe",
+    "size": 113434480,
+    "sha256": "e1a4f22ae62675063c51d00ba3f43edaa428147d5c865099553b80a0329d2f33"
   },
   "parts": [
     {
-      "name": "ModernosSofaERP-Setup-1.15.1.parte0.bin",
+      "name": "ModernosSofaERP-Setup-1.15.2.parte0.bin",
       "size": 39845888,
-      "sha256": "8ad2c09148a7fba8c749c6603399076e0adedba13fa504f6140461d0a7ff66ae"
+      "sha256": "6f78b3bbcd75753f630f482d23c132b7ffc318e45baf8c9be9f786872c656ee1"
     },
     {
-      "name": "ModernosSofaERP-Setup-1.15.1.parte1.bin",
+      "name": "ModernosSofaERP-Setup-1.15.2.parte1.bin",
       "size": 39845888,
-      "sha256": "0cc23d6200a1232cf10bb33f94c612df780063e8143d0651448d27d86a85ef51"
+      "sha256": "24e069468e850ba2709f0c4747000b8ddb25b90fea3669cde302b58a8ef5be34"
     },
     {
-      "name": "ModernosSofaERP-Setup-1.15.1.parte2.bin",
-      "size": 33710734,
-      "sha256": "ee98daf497f87471fe9d8b3a03531c53ff8f8d55a813b79377cb604b2a9b75fd"
+      "name": "ModernosSofaERP-Setup-1.15.2.parte2.bin",
+      "size": 33742704,
+      "sha256": "8cdd72efe627181b2cfbfddadc887dd94c8ca621bc2570fa59f2d1164c7c2e41"
     }
   ]
 }
