@@ -1,28 +1,28 @@
 {
-  "version": "1.15.6",
-  "published_at": "2026-12-03T02:45:07.597Z",
-  "notes": "• Instalador corrigido: se o programa estiver aberto, o instalador fecha e ESPERA o Windows liberar o arquivo (até 30 s) antes de copiar — não aparece mais o erro \"Erro ao abrir o arquivo para gravação\". Se mesmo assim não conseguir, pede para fechar o programa e clicar em Repetir, sem apagar nada antes.",
+  "version": "1.15.7",
+  "published_at": "2026-12-03T03:07:11.747Z",
+  "notes": "• Novas fotos da marca no programa: tela de entrada, faixa do Dashboard, faixa do Resumo do dia e cartão do menu lateral (alterna entre duas fotos a cada vez que o programa abre).\n• As fotos podem ser trocadas a qualquer momento em Configurações → Identidade visual.",
   "installer": {
-    "name": "ModernosSofaERP-Setup-1.15.6.exe",
-    "url": "ModernosSofaERP-Setup-1.15.6.exe",
-    "size": 113409708,
-    "sha256": "88daa2783580c91ddd6f36050712100f32734431c572f969f88c48e3824bba85"
+    "name": "ModernosSofaERP-Setup-1.15.7.exe",
+    "url": "ModernosSofaERP-Setup-1.15.7.exe",
+    "size": 113619109,
+    "sha256": "ba950eb21ec2838d71b47574e4975e667a1b71ac4a5f6ecf6dfb0e320d54a05f"
   },
   "parts": [
     {
-      "name": "ModernosSofaERP-Setup-1.15.6.parte0.bin",
+      "name": "ModernosSofaERP-Setup-1.15.7.parte0.bin",
       "size": 39845888,
-      "sha256": "0ed34af871db5223bc3d83d6cc28b5c6a04afd9f669e7248040f60b2770a677c"
+      "sha256": "094f951f5bd27fa8ba6536420476d783fa25ee7983c018403a3c4264f87c8155"
     },
     {
-      "name": "ModernosSofaERP-Setup-1.15.6.parte1.bin",
+      "name": "ModernosSofaERP-Setup-1.15.7.parte1.bin",
       "size": 39845888,
-      "sha256": "0978f33d7750b044daceb7cf684d0eaafa8342e337d0faad43f52579cefb2c0c"
+      "sha256": "a00d525c45e3137c4b4075490a733808b608f926cddcdf0358eb63018f7eea96"
     },
     {
-      "name": "ModernosSofaERP-Setup-1.15.6.parte2.bin",
-      "size": 33717932,
-      "sha256": "7f38b41a062e9701fc1105c65c585875170abff96c2bfc56e310a2bb97597d28"
+      "name": "ModernosSofaERP-Setup-1.15.7.parte2.bin",
+      "size": 33927333,
+      "sha256": "6fa97f25c041389535361885bc730e10a127933db74276a54b9e537d218c4b32"
     }
   ]
 }
