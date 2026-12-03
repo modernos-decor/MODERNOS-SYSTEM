@@ -1,28 +1,28 @@
 {
-  "version": "1.16.0",
-  "published_at": "2026-12-03T04:32:41.685Z",
-  "notes": "• Pedido mais fácil: no topo de cada pedido há uma barra de situação — Orçamento › Confirmado › Em produção › Pronto › Entregue. Um clique muda a situação (pedido cancelado por engano também volta com um clique).\n• Entregar: ao clicar em \"Entregue\" (ou no botão Entregar) abre uma janela simples: data da entrega e se recebeu algo — tudo o que faltava, 50% ou outro valor. Em um passo o pedido fica entregue e o pagamento registrado.\n• Registrar pagamento: botão no pedido e na lista de pedidos — tudo o que falta, 50% ou outro valor, com data e forma de pagamento (a taxa da maquininha sai sozinha).\n• Lista de pedidos com ações rápidas em cada linha: Entregar e Receber, sem abrir o pedido.\n• Excluir pedido de verdade (administrador): apaga o pedido e tudo ligado a ele, pedindo para digitar o número do pedido para confirmar. Para o cliente que desistiu, continue usando Cancelar.\n• Dashboard mais claro: o Faturamento mostra quantos pedidos entregues entraram no período (troque para \"Este ano\" para ver mais meses) e o Resultado avisa quando há pedido sem custo lançado (aí não é o lucro real).\n• Quadro de produção do Dashboard compacto (cartões pequenos).",
+  "version": "1.16.1",
+  "published_at": "2026-12-03T04:56:38.097Z",
+  "notes": "• Leitor de fichas em texto mais esperto: entende \"À vista R$ X ou no cartão R$ Y\" (com a forma antes do valor), respeita \"escolhido: cartão\", guarda o adicional com o preço (ex.: \"Estrutura SOFT + Molas (R$ 400)\") e os detalhes escritos depois do tamanho (ex.: \"braços de 15 cm com costura frisada\").",
   "installer": {
-    "name": "ModernosSofaERP-Setup-1.16.0.exe",
-    "url": "ModernosSofaERP-Setup-1.16.0.exe",
-    "size": 113434158,
-    "sha256": "9d0e4e8634a01e557dae3b82861f76f12bea188386cc81fbef555ed1fa770bc0"
+    "name": "ModernosSofaERP-Setup-1.16.1.exe",
+    "url": "ModernosSofaERP-Setup-1.16.1.exe",
+    "size": 113484965,
+    "sha256": "a1897ccfdc9788290f46e62a3d82bcbc3f6aedc48deef4f620e22a860006d8a2"
   },
   "parts": [
     {
-      "name": "ModernosSofaERP-Setup-1.16.0.parte0.bin",
+      "name": "ModernosSofaERP-Setup-1.16.1.parte0.bin",
       "size": 39845888,
-      "sha256": "f6819898f6d6dcba468acaae84fa689bda529850a64b269f9382c528bf0fdd80"
+      "sha256": "e964e636513ae3df724f2d11e2405404c84aa96f7b9b5d4e151e1e7bb992b47c"
     },
     {
-      "name": "ModernosSofaERP-Setup-1.16.0.parte1.bin",
+      "name": "ModernosSofaERP-Setup-1.16.1.parte1.bin",
       "size": 39845888,
-      "sha256": "a39e9c3e9d9cc4501eba994431fc6b9c3ed5de5787fdfab07a496be020ece271"
+      "sha256": "50807ca9c77141eb9f6e5ae41818f159297caa9632bfe868dec5005bd9af5a67"
     },
     {
-      "name": "ModernosSofaERP-Setup-1.16.0.parte2.bin",
-      "size": 33742382,
-      "sha256": "06ae084e97e7937d940f732924974bea7a06a9e0be2c6db48abaacb8c37ba376"
+      "name": "ModernosSofaERP-Setup-1.16.1.parte2.bin",
+      "size": 33793189,
+      "sha256": "e6ab5eac78e303b9541d3c7d1c694e70acc254591efc66e4eb4d2b81f03a04d8"
     }
   ]
 }
